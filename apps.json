@@ -28,15 +28,14 @@
       "version": "47.9.3",
       "versionCode": 1,
       "category": "Соцсети",
-      "summary": "Лучшая соцсеть, созданная компанией \"ByteDance\", и побила все рекорды по числу пользователей.",
+      "summary": "Лучшая соцсеть, созданная компанией \"ByteDance\", побившая все рекорды по числу пользователей.",
       "description": "Пофикшены баги",
       "icon": "icons/IMG_c2eb877c-8b3a-4579-a6c7-bd668afba04d.png",
       "apk": "https://github.com/{{OWNER}}/{{REPO}}/releases/download/keyboard-1.0/LiquidGlassKeyboard.apk",
       "sha256": "",
       "size": 0,
       "updated": "2026-12-05",
-      "changelog": ["Пофиксили баг с вылетами", "Пофикшено все баги"],
-      "hidden": true
+      "changelog": ["Пофиксили баг с вылетами", "Пофикшены все баги"]
     }
   ]
 }
