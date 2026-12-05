@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apkly</title>
+<meta name="theme-color" content="#1b2a6b">
+<link rel="icon" href="icons/store.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<header class="top glass">
+  <a class="brand" href="./"><img src="icons/store.png" alt=""><span id="storeName">Apkly</span></a>
+  <input id="q" type="search" placeholder="Поиск приложений" autocomplete="off">
+  <a id="storeApk" class="btn accent" href="#">Скачать магазин</a>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Приложения для Android,<br>которым вы доверяете</h1>
+    <p id="tagline"></p>
+  </section>
+  <nav id="chips" class="chips"></nav>
+  <div id="status" class="status">Загрузка каталога…</div>
+  <section id="grid" class="grid"></section>
+</main>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-card glass" role="dialog" aria-modal="true">
+    <button class="close" id="close" aria-label="Закрыть">✕</button>
+    <div id="sheetBody"></div>
+  </div>
+</div>
+
+<footer>Каталог хранится в <code>apps.json</code> в репозитории, файлы — в GitHub Releases.</footer>
+<script src="app.js"></script>
+</body>
+</html>

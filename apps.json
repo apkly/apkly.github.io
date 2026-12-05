@@ -1,0 +1,42 @@
+{
+  "store": {
+    "name": "Apkly",
+    "tagline": "Свой магазин приложений на GitHub",
+    "apk": "https://github.com/{{OWNER}}/{{REPO}}/releases/latest/download/store.apk"
+  },
+  "apps": [
+    {
+      "id": "apkly",
+      "name": "Apkly",
+      "package": "com.customstore.app",
+      "version": "1.0",
+      "versionCode": 1,
+      "category": "Магазины",
+      "summary": "Это приложение-магазин. Обновляет само себя.",
+      "description": "Клиент каталога. Показывает приложения из apps.json, скачивает APK из GitHub Releases, проверяет SHA-256 и запускает установку.",
+      "icon": "icons/store.png",
+      "apk": "https://github.com/{{OWNER}}/{{REPO}}/releases/latest/download/store.apk",
+      "sha256": "",
+      "size": 0,
+      "updated": "2026-12-05",
+      "changelog": ["Первый выпуск"]
+    },
+    {
+      "id": "liquid-glass-keyboard",
+      "name": "Liquid Glass Keyboard",
+      "package": "com.liquidglass.keyboard",
+      "version": "1.0",
+      "versionCode": 1,
+      "category": "Инструменты",
+      "summary": "Клавиатура в стиле iOS Liquid Glass.",
+      "description": "Стеклянные клавиши, размытие фона, пузырь над буквой, RU и EN раскладки, звук клика как на iPhone.",
+      "icon": "icons/keyboard.png",
+      "apk": "https://github.com/{{OWNER}}/{{REPO}}/releases/download/keyboard-1.0/LiquidGlassKeyboard.apk",
+      "sha256": "",
+      "size": 0,
+      "updated": "2026-12-05",
+      "changelog": ["Русская и английская раскладки", "Звук клика из вашего видео"],
+      "hidden": true
+    }
+  ]
+}
