@@ -22,20 +22,20 @@
       "changelog": ["Первый выпуск"]
     },
     {
-      "id": "liquid-glass-keyboard",
-      "name": "Liquid Glass Keyboard",
-      "package": "com.liquidglass.keyboard",
-      "version": "1.0",
+      "id": "tiktok",
+      "name": "TikTok",
+      "package": "com.zhiliaoapp.musically",
+      "version": "47.9.3",
       "versionCode": 1,
-      "category": "Инструменты",
-      "summary": "Клавиатура в стиле iOS Liquid Glass.",
-      "description": "Стеклянные клавиши, размытие фона, пузырь над буквой, RU и EN раскладки, звук клика как на iPhone.",
-      "icon": "icons/keyboard.png",
+      "category": "Соцсети",
+      "summary": "Лучшая соцсеть созданная компанией "ByteDance" и побила все рекорды по пользователям.",
+      "description": "Пофикшены баги",
+      "icon": "icons/IMG_c2eb877c-8b3a-4579-a6c7-bd668afba04d.png",
       "apk": "https://github.com/{{OWNER}}/{{REPO}}/releases/download/keyboard-1.0/LiquidGlassKeyboard.apk",
       "sha256": "",
       "size": 0,
       "updated": "2026-12-05",
-      "changelog": ["Русская и английская раскладки", "Звук клика из вашего видео"],
+      "changelog": ["Пофиксили баг с вылетами", "Пофикшено все баги"],
       "hidden": true
     }
   ]
