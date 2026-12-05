@@ -1,8 +1,8 @@
 {
   "store": {
     "name": "Apkly",
-    "tagline": "Свой магазин приложений на GitHub",
-    "apk": "https://github.com/{{OWNER}}/{{REPO}}/releases/latest/download/store.apk"
+    "tagline": "Магазин приложений на Android!",
+    "apk": "https://github.com/apkly/apkly.github.io/raw/refs/heads/main/base.apk"
   },
   "apps": [
     {
@@ -13,9 +13,9 @@
       "versionCode": 1,
       "category": "Магазины",
       "summary": "Это приложение-магазин. Обновляет само себя.",
-      "description": "Клиент каталога. Показывает приложения из apps.json, скачивает APK из GitHub Releases, проверяет SHA-256 и запускает установку.",
+      "description": "Лучший магазин приложений",
       "icon": "icons/store.png",
-      "apk": "https://github.com/{{OWNER}}/{{REPO}}/releases/latest/download/store.apk",
+      "apk": "https://github.com/apkly/apkly.github.io/raw/refs/heads/main/base.apk",
       "sha256": "",
       "size": 0,
       "updated": "2026-12-05",
