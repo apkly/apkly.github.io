@@ -1,0 +1,50 @@
+name: Unpack site.zip
+
+on:
+  push:
+    branches: [main]
+    paths: [site.zip]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Распаковать site.zip в корень
+        id: unpack
+        run: |
+          if [ ! -f site.zip ]; then
+            echo "site.zip не найден"
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          rm -rf /tmp/unz && mkdir /tmp/unz
+          unzip -q site.zip -d /tmp/unz -x "__MACOSX/*" "*.DS_Store" ".github/*" "*/.github/*"
+          SRC=/tmp/unz
+          if [ "$(ls -A /tmp/unz | wc -l)" = "1" ] && [ -d "$(ls -d /tmp/unz/* | head -1)" ]; then
+            SRC="$(ls -d /tmp/unz/* | head -1)"
+          fi
+          cp -a "$SRC"/. .
+          rm -f site.zip
+          echo "found=true" >> "$GITHUB_OUTPUT"
+
+      - name: Закоммитить
+        if: steps.unpack.outputs.found == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Распаковать site.zip"
+          git push
+
+      - name: Запустить публикацию сайта
+        if: steps.unpack.outputs.found == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml
